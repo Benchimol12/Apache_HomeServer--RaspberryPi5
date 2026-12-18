@@ -127,8 +127,8 @@ Each feature has a short description and a reserved spot for evidence (screensho
 
 ### 1. SSH restricted to the local network
 
-**What was done:** SSH access is only possible from inside the same local network.
-**How it was done:** TODO: describe the method actually used (for example firewall rule limited to the LAN subnet, `ListenAddress`, no router port forwarding) and why.
+**What was done:** SSH access is only possible from inside the same local network and only by the predefined users. The users cannot have root priviliges.
+**How it was done:** To restric the access only to the local network no router port forwarding was configured and to restric the users it was necessary to add comands to the sshd_config file located in "/etc/ssh". This configurations were made in order to limit the access from outside (internet) and avoid possible security breaches of having a server exposed online.
 **Details:** [`ssh/README.md`](ssh/README.md)
 
 > 📷 **Evidence placeholders**
