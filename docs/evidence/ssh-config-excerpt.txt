@@ -1,0 +1,10 @@
+In the file "sshd_config" located in the folder "/etc/ssh" add the following comands:
+
+#### Manually added configuration ####
+## Choosing the port the service will listen to
+Port 23
+## Choosing which users will have access to the server using ssh
+AllowUsers djon
+## Restricting the user type that has remote access and that the allowed user cannot become root
+PermitRootLogin no
+
