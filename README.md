@@ -83,10 +83,10 @@ More detail, including design decisions, in [`docs/architecture.md`](docs/archit
 | Component | Status | Details | Evidence |
 |---|---|---|---|
 | SSH restricted to the local network | ✅ Implemented | [`ssh/`](ssh/) | `docs/evidence/ssh-*` |
-| Pi-hole | ✅ Implemented | [`pihole/`](pihole/) | `docs/evidence/pihole-*` |
-| Apache web server + 3 test websites | ✅ Implemented | [`apache/`](apache/) | `docs/evidence/apache-*` |
-| MariaDB | ✅ Implemented | [`mariadb/`](mariadb/) | `docs/evidence/mariadb-*` |
-| phpMyAdmin (via Apache) | ✅ Implemented | [`mariadb/`](mariadb/), [`apache/`](apache/) | `docs/evidence/phpmyadmin-*` |
+| Pi-hole | 🚧 in progress | [`pihole/`](pihole/) | `docs/evidence/pihole-*` |
+| Apache web server + 3 test websites | 🚧 in progress | [`apache/`](apache/) | `docs/evidence/apache-*` |
+| MariaDB | 🚧 in progress | [`mariadb/`](mariadb/) | `docs/evidence/mariadb-*` |
+| phpMyAdmin (via Apache) | 🚧 in progress | [`mariadb/`](mariadb/), [`apache/`](apache/) | `docs/evidence/phpmyadmin-*` |
 | SSH key-only authentication + fail2ban | 💡 Planned / to verify | [`ssh/`](ssh/) | n/a |
 | Firewall (ufw / nftables) | 💡 Planned / to verify | [`docs/security.md`](docs/security.md) | n/a |
 | HTTPS (TLS) on Apache | 💡 Planned | [`apache/`](apache/) | n/a |
@@ -102,16 +102,20 @@ Legend: ✅ implemented · 🚧 in progress · 💡 planned
 
 | Item | Details |
 |---|---|
-| Board | Raspberry Pi 5 (TODO: RAM size) |
-| Storage | TODO: microSD / NVMe model and size |
-| Power supply | TODO: official 27 W USB-C PSU or equivalent |
+| Board | Raspberry Pi 5 (8GB LPDDR4X) |
+| Storage | 128GB microSD |
+| Power supply | official 27W USB-C |
 | Cooling | TODO: active cooler / case |
-| Operating system | Raspberry Pi OS (TODO: version, 64-bit, Lite or Desktop) |
-| Web server | Apache2 (TODO: version) |
-| Database | MariaDB (TODO: version) |
-| DB admin | phpMyAdmin (TODO: version) |
-| DNS filtering | Pi-hole (TODO: version) |
-| Remote access | OpenSSH server |
+| Operating system | 64-bit Desktop Raspberry Pi OS 
+| Kernel version | Linux 6.12.115+rpt-rpi-2712 |
+| Debian version | Debian GNU/Linux 12 (bookworm)  |
+| Web server | Apache2 (Apache/2.4.71 (Debian)) |
+| Database | MariaDB (10.11.19-MariaDB-0+deb12u1 Debian 12) |
+| DB admin | phpMyAdmin (4:5.2.1+dfsg-1+deb12u1) |
+| Pi-hole system managing scripts |  Core version is v6.3 |
+| Pi-hole DNS filtering |  FTL (Faster Than Light) version is v6.4.1 |
+| Pi-hole web interface |  Web version is v6.4 |
+| Remote access | OpenSSH server (1:9.2p1-2+deb12u10) |
 
 ---
 
